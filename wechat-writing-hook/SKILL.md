@@ -62,6 +62,8 @@ If the user has not specified the type, recommend one based on the material.
 
 ### Step 1: Topic Direction
 
+Use `references/topic.md` for the public topic method.
+
 Turn the user's idea into a problem worth writing about.
 
 Check:
@@ -109,6 +111,8 @@ Output:
 
 ### Step 3: Title Angles
 
+Use `references/title.md` for title angle patterns and checks.
+
 Create title options that point to tension, not just topic labels.
 
 Useful angles:
@@ -137,6 +141,8 @@ Output:
 
 ### Step 4: Theme and Argument
 
+Use `references/theme.md` for theme, argument, and support design.
+
 Turn the chosen title into a clear article judgment.
 
 Check:
@@ -155,6 +161,8 @@ Output:
 - The emotional route from opening to ending.
 
 ### Step 5: Material Plan
+
+Use `references/material.md` for material types, jobs, and selection checks.
 
 Decide what each material is supposed to do before writing.
 
@@ -183,6 +191,8 @@ Output:
 - Which material should not be used.
 
 ### Step 6: Article Structure
+
+Use `references/structure.md` for general structures. For story tasks, also use `references/story-structure.md`.
 
 Build a readable path, not a dense outline.
 
@@ -216,6 +226,8 @@ Output:
 
 ### Step 7: Draft Writing
 
+Use `references/style.md` for language rhythm and public style guardrails.
+
 Write only after the topic, reader, title, theme, material, and structure are clear.
 
 Writing rules:
@@ -238,6 +250,8 @@ If writing a draft:
 - Ask what needs adjustment before moving into line refinement or final review.
 
 ### Step 8: Line Refinement and Final Check
+
+Use `references/quotes.md` for line refinement and `references/checklist.md` for the final review.
 
 After the draft is accepted, improve the key lines and run a pre-publish check.
 

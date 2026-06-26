@@ -11,7 +11,17 @@ GitHub 仓库建议保持这个结构：
 ```text
 <repo>/
 └── wechat-writing-hook/
-    └── SKILL.md
+    ├── SKILL.md
+    └── references/
+        ├── topic.md
+        ├── title.md
+        ├── theme.md
+        ├── material.md
+        ├── structure.md
+        ├── story-structure.md
+        ├── style.md
+        ├── quotes.md
+        └── checklist.md
 ```
 
 仓库地址：
@@ -62,7 +72,7 @@ cp -R /tmp/wechat-writing-hook-skill/wechat-writing-hook ~/.codex/skills/
 ls ~/.codex/skills/wechat-writing-hook
 ```
 
-看到 `SKILL.md` 即表示文件已放到正确位置。
+看到 `SKILL.md` 和 `references` 文件夹，即表示文件已放到正确位置。
 
 然后重启 Codex 或开启一个新的 Codex 会话，让 skill 被重新加载。
 
@@ -123,7 +133,7 @@ Copy-Item -Recurse -Force "$tmp\wechat-writing-hook" $target
 Get-ChildItem "$env:USERPROFILE\.codex\skills\wechat-writing-hook"
 ```
 
-看到 `SKILL.md` 即表示文件已放到正确位置。
+看到 `SKILL.md` 和 `references` 文件夹，即表示文件已放到正确位置。
 
 然后重启 Codex 或开启一个新的 Codex 会话，让 skill 被重新加载。
 
@@ -165,12 +175,14 @@ macOS：
 
 ```text
 ~/.codex/skills/wechat-writing-hook/SKILL.md
+~/.codex/skills/wechat-writing-hook/references/topic.md
 ```
 
 Windows：
 
 ```text
 C:\Users\<你的用户名>\.codex\skills\wechat-writing-hook\SKILL.md
+C:\Users\<你的用户名>\.codex\skills\wechat-writing-hook\references\topic.md
 ```
 
 ### 2. 私有仓库 clone 失败
